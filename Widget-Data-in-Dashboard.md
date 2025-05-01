@@ -24,19 +24,19 @@ RECIEVER -
 
 ### Solution A
 
-Widget 1 : Timeline Visualization.
+**Widget 1 : Timeline Visualization.**
 
 This widget is responsible to show rental periods across time. Use start_date and end_date from the request parameters. This type of chart 
 would be a **horizontal bar chart** and would be useful if the client had many invoices over time and wants to track rent collection or due periods.
 
 
-Widget 2 : Invoice totals over time. \ Tax collected over time.
+**Widget 2 : Invoice totals over time. \ Tax collected over time.**
 
 This widget is responsible to display rent collected across months. This chart should use line chart or a bar chart to display the selected data. This shows trends in payments and hence can be useful for landlords and accountants. I want this widget to be able to support both variations because of their 
 relationship in nature. This should also prove useful to the client as it can visualize tax amounts if tax rates or totals vary. The chart that can be used to display this would be a stacked bar or a line chart.
 
 
-Widget 3 : Item type Frequency Visualization.
+**Widget 3 : Item type Frequency Visualization.**
 
 This widget is responsible to display types of items / services invoiced. Eg, "Rent", "Utilities" and all of that would be for data visualization purposes. The chart type to use in this scenario is Bar Chart or Treemap. This chart can prove useful if the client is akin to seeing what type of expenses is his invoices drafting up.
 
