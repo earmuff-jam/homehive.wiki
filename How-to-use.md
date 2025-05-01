@@ -7,6 +7,12 @@ Project "Invoicer" is designed to be a very intuitive solution to a rather compl
 
 The application is deployed via `netlify` and can be access from anywhere easily. Attempt to secure an internet connection and navigate to `https://earmuffinvoicer.netlify.app/` to start the application. For other devices, follow respective action to load the application in your choice of device.
 
+
+### Header
+
+The header is responsible to allow the user to print the selected "invoice". They can also change the theme of the application from here. All sections contains their own `help and support` manual denoted by `help [question mark]` sign
+
+
 ### Navigation Bar
 
 The "Navigation Bar" on the left hand side of the app. This bar is useful to navigate between various features that are allocated to you as a user. You have the option to "View Invoice" which lets you view the current invoice. You also have the option to edit the invoice, this lets you edit the invoice. Furthermore, add salutation to the respective audience members by adding your name in "Sender" and the "audience member" name in "Receiver". 
