@@ -20,10 +20,6 @@ RECIEVER -
 
 ```
 
-
-
-### Solution A
-
 **Widget 1 : Timeline Visualization.**
 
 This widget is responsible to show rental periods across time. Use start_date and end_date from the request parameters. This type of chart 
@@ -40,3 +36,28 @@ relationship in nature. This should also prove useful to the client as it can vi
 
 This widget is responsible to display types of items / services invoiced. Eg, "Rent", "Utilities" and all of that would be for data visualization purposes. The chart type to use in this scenario is Bar Chart or Treemap. This chart can prove useful if the client is akin to seeing what type of expenses is his invoices drafting up.
 
+
+**Widget 4 : Invoice Details Table View.**
+
+This widget is responsible to display data in the form of table. Eg,
+
+```json
+[
+  {
+    "invoice_title": "Rent for the month of March",
+    "sender": "test test",
+    "receiver": "test test",
+    "start_date": "2025-04-15",
+    "end_date": "2025-04-30",
+    "total": 1.00,
+    "payment_status": "Paid",
+    "payment_method": "Zelle",
+    "updated_on": "2025-04-15T13:14:09.627Z"
+  }
+]
+```
+This JSON can be extended to support an array of invoices. Eg, "total" is based on quantity * price per line item (you could sum multiple items), "payment_status" is calculated (e.g., if total payments cover the total due), "sender" and "receiver" are simple name concatenations.
+
+We should also support filter and sort for a couple of the selected rows. We use `mrtv2 table` for data display so filter and sort support should be out of the box as well. It would awesome if we could get pagination to work as well.
+
+We should also offer the ability to export this data set since it could be important for the user.
