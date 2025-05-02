@@ -56,6 +56,23 @@ This widget is responsible to display data in the form of table. Eg,
   }
 ]
 ```
+```
+Invoice Title: From title
+
+Sender / Receiver: Names from respective objects
+
+Start/End Date: Billing range
+
+Total ($): Sum of all payment or quantity * price in items
+
+Payment Status: Show "Paid" if payment >= price, else "Due"
+
+Payment Method: From items[].payment_method (if only one item, or you could show multiple if necessary)
+
+Updated On: Invoice update timestamp
+
+```
+
 This JSON can be extended to support an array of invoices. Eg, "total" is based on quantity * price per line item (you could sum multiple items), "payment_status" is calculated (e.g., if total payments cover the total due), "sender" and "receiver" are simple name concatenations.
 
 We should also support filter and sort for a couple of the selected rows. We use `mrtv2 table` for data display so filter and sort support should be out of the box as well. It would awesome if we could get pagination to work as well.
