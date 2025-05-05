@@ -25,6 +25,7 @@ RECIEVER -
 This widget is responsible to show rental periods across time. Use start_date and end_date from the request parameters. This type of chart 
 would be a **horizontal bar chart** and would be useful if the client had many invoices over time and wants to track rent collection or due periods.
 
+![image](https://github.com/user-attachments/assets/865fc5e2-534c-4263-8ead-f6312c24bad1)
 
 **Widget 2 : Invoice totals over time. \ Tax collected over time.**
 
