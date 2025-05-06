@@ -42,6 +42,8 @@ relationship in nature. This should also prove useful to the client as it can vi
 
 This widget is responsible to display types of items / services invoiced. Eg, "Rent", "Utilities" and all of that would be for data visualization purposes. The chart type to use in this scenario is Bar Chart or Treemap. This chart can prove useful if the client is akin to seeing what type of expenses is his invoices drafting up.
 
+![image](https://github.com/user-attachments/assets/be5a8b5d-a1ef-42af-b0ce-6b7c27cd33a8)
+
 
 **Widget 4 : Invoice Details Table View.**
 
