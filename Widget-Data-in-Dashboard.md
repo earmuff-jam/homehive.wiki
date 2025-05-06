@@ -32,6 +32,11 @@ would be a **horizontal bar chart** and would be useful if the client had many i
 This widget is responsible to display rent collected across months. This chart should use line chart or a bar chart to display the selected data. This shows trends in payments and hence can be useful for landlords and accountants. I want this widget to be able to support both variations because of their 
 relationship in nature. This should also prove useful to the client as it can visualize tax amounts if tax rates or totals vary. The chart that can be used to display this would be a stacked bar or a line chart.
 
+![image](https://github.com/user-attachments/assets/1e4f034a-9c1a-4088-9ca2-435c7366b5ed)
+
+![image](https://github.com/user-attachments/assets/1b009245-db63-45ec-9d23-115657072cae)
+
+
 
 **Widget 3 : Item type Frequency Visualization.**
 
