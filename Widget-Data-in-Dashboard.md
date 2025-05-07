@@ -70,3 +70,6 @@ This JSON can be extended to support an array of invoices. Eg, "total" is based 
 We should also support filter and sort for a couple of the selected rows. We use `mrtv2 table` for data display so filter and sort support should be out of the box as well. It would awesome if we could get pagination to work as well.
 
 We should also offer the ability to export this data set since it could be important for the user.
+
+![image](https://github.com/user-attachments/assets/86601eeb-476b-4e4a-8fcf-46b490dc041a)
+
