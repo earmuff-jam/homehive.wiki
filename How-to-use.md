@@ -21,6 +21,9 @@ The "Navigation Bar" on the left hand side of the app. This bar is useful to nav
 
 The home page of the "Invoicer" application talks about what "Invoicer" can do and how it has impacted lives.
 
+### Dashboard Page
+
+Requires feature flags to be turned on. Displays couple of widgets, displaying charts, to support visual interpretation of the invoice data. 
 
 ### View Invoice
 
