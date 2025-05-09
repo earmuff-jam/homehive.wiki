@@ -7,3 +7,4 @@ This section is dedicated to improving the project "Invoicer". From various tool
 | Topic Link           | Description                                              |
 |----------------------|----------------------------------------------------------|
 | [Widget Data in Dashboard](https://github.com/earmuff-jam/invoicer/wiki/Widget-Data-in-Dashboard) | Widget Data in Dashboard|
+| [Support bulk invoice uploads](https://github.com/earmuff-jam/invoicer/wiki/Support-bulk-invoice-upload) | Support bulk invoice uploads|
