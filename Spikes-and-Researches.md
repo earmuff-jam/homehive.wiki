@@ -7,5 +7,6 @@ This section is dedicated to improving the project "Invoicer". From various tool
 | Topic Link           | Description                                              |
 |----------------------|----------------------------------------------------------|
 | [Widget Data in Dashboard](https://github.com/earmuff-jam/invoicer/wiki/Widget-Data-in-Dashboard) | Widget Data in Dashboard|
-| [Support bulk invoice uploads](https://github.com/earmuff-jam/invoicer/wiki/Support-bulk-invoice-upload) | Support bulk invoice uploads|
-| [Netlify serverless functions](https://github.com/earmuff-jam/invoicer/wiki/Netlify-Serverless-Functions) | Netlify serverless functions|
+| [Support Bulk Invoice Uploads](https://github.com/earmuff-jam/invoicer/wiki/Support-bulk-invoice-upload) | Support Bulk Invoice Uploads|
+| [Netlify Serverless functions](https://github.com/earmuff-jam/invoicer/wiki/Netlify-Serverless-Functions) | Netlify Serverless Functions|
+| [Data Structure and System Architecture](https://github.com/earmuff-jam/invoicer/wiki/Data-structure-and-System-Architecture) | Data Structure and System Architecture|
