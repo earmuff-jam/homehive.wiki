@@ -16,3 +16,9 @@ Login portal should allow users to sign up. They carry the role property. This r
 Logged in users should also be able to get recurring emails notifying rent due. This email setup should occur on a monthly basis. An automated reminder form template can be drafted so that the owner can send that drafted template via email. We should leverage netlify functions for this feature or we should leverage the firestore db.
 
 Logged in users should also be able to use DocuSign or something similar to store and sign documents. These documents can be saved to Amazon s3 which then can be pulled and displayed to the client. Both parties should be able to view their respective documents when they click on the list.
+
+
+
+## Visual Diagram of Login Workflow
+
+![image](https://github.com/user-attachments/assets/d73bfc6e-9288-4b9b-b3fe-200cc76b2a73)
