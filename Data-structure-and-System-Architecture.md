@@ -22,3 +22,8 @@ Logged in users should also be able to use DocuSign or something similar to stor
 ## Visual Diagram of Login Workflow
 
 ![image](https://github.com/user-attachments/assets/d73bfc6e-9288-4b9b-b3fe-200cc76b2a73)
+
+
+## Visual Diagram of Sign up workflow
+
+![image](https://github.com/user-attachments/assets/d5915b51-b9e1-4d76-99d8-c9cd3e53eb05)
