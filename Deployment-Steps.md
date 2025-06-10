@@ -25,5 +25,6 @@ is populated in the public folder under `src`. This allows the users to view wha
 
 ![image](https://github.com/user-attachments/assets/5554674e-bddd-4f74-9682-254286fe7a08)
 
+6. After all of this steps completed, we only have to now create a tag, let github create a release from that tag and keep `main` clean. If you would like, you can check its deployment status from netlify as well.
 
-6. Once everything is completed, you should follow the steps outlined [here](https://github.com/earmuff-jam/invoicer/blob/main/dev/README.md#deployment-and-git-tag)
+7. If everything is correct, the new version should be deployed in the web. Learn more about git tag and versioning from [here](https://github.com/earmuff-jam/invoicer/blob/main/dev/README.md#deployment-and-git-tag)
