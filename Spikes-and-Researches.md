@@ -10,3 +10,4 @@ This section is dedicated to improving the project "Invoicer". From various tool
 | [Support Bulk Invoice Uploads](https://github.com/earmuff-jam/invoicer/wiki/Support-bulk-invoice-upload) | Support Bulk Invoice Uploads|
 | [Netlify Serverless functions](https://github.com/earmuff-jam/invoicer/wiki/Netlify-Serverless-Functions) | Netlify Serverless Functions|
 | [Data Structure and System Architecture](https://github.com/earmuff-jam/invoicer/wiki/Data-structure-and-System-Architecture) | Data Structure and System Architecture|
+| [Stripe Payment Services](https://github.com/earmuff-jam/invoicer/wiki/Stripe-Payment-Services) | Stripe Payment Services|
