@@ -11,3 +11,4 @@ This section is dedicated to improving the project "Invoicer". From various tool
 | [Netlify Serverless functions](https://github.com/earmuff-jam/invoicer/wiki/Netlify-Serverless-Functions) | Netlify Serverless Functions|
 | [Data Structure and System Architecture](https://github.com/earmuff-jam/invoicer/wiki/Data-structure-and-System-Architecture) | Data Structure and System Architecture|
 | [Stripe Payment Services](https://github.com/earmuff-jam/invoicer/wiki/Stripe-Payment-Services) | Stripe Payment Services|
+| [Payment Intent and Lifecycle](https://github.com/earmuff-jam/invoicer/wiki/Payment-Intent-and-Lifecycle) | Payment Intent and Lifecycle|
