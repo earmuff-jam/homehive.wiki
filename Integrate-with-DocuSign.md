@@ -4,7 +4,7 @@ In this document, we outline how we manage the ability to sign documents and vie
 
 ### Developer Guide
 
-1. Install the docusign sdk. 
+1. Install the docusign sdk. [ npm install --save docusign-esign ]
 2. Use provided "api" to manage "envelope" ( aka the individual record of document )
 
 ### Architecture Overview
