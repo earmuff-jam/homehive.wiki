@@ -51,10 +51,6 @@ Located on the left side, the navigation bar allows you to access all major Invo
 
  5. Receiver – Edit the details of the invoice recipient
 
-#### Home Page
-
-The Home Page provides an overview of the Invoicer tool, including its purpose, benefits, and how it helps simplify the invoice-creation workflow.
-
 #### Dashboard
 
 (Feature-flag dependent)
@@ -91,51 +87,79 @@ Receiver – The individual or organization receiving the invoice
 For example, if Client A sends an invoice to Client B, Client A is the Sender, and Client B is the Receiver.
 
 
+
 ## Rental – How to Use the Application
 
 The Rental app helps users manage properties, rental activity and customize templates for quick access. Designed with clarity and simplicity, Rental ensures that users can rent only one unit at a time, preventing overlaps or conflicts. All rental clients are automatically enabled in the "APRS System" [Automatic Payment Reminder System] which allows rental tenants to get email notifications when associated rents are due.
 
-Rental Features
-Property List Page
+Running the Rental Application
 
-View all available rental units.
-Select any property to see more details or initiate the rental process.
+Visit:
+https://homehivesolutions.com/
 
-Single Property Page
+### Application Layout
+
+#### Header
+
+The header contains quick-access functionality:
+
+ - Print Invoice – Instantly print the currently selected invoice
+
+ - Theme Switcher – Toggle between available display themes
+
+ - Help (?) – Page-specific walkthrough and quick tips
+
+#### Navigation Bar
+
+Located on the left side, the navigation bar allows you to access all major Rental features:
+
+ 1. My Properties – View list of your properties. Users can also add new properties.
+
+ 2. Property detail – View details about the currently selected property. Users can associate tenants from here.
+
+ 3. My Rental Unit - View details about the currently renting unit. As requested by our clients, users are not allowed to rent at multiple units at the same time.
+
+ 4. Settings - View profile related settings. Update or customize templates to send to your current renter. Link stripe to enable seamless payment services from tenant.
+
+#### My Properties
+
+Create or add properties to the system from here. You can associate projected rent increase from here. Once tenants are associated in the system, you can also use "Quick Connect" feature to send default reminders or custom templates.
+
+#### Property Detail
 
 View detailed information about a specific property, including:
 
-Unit description
+- Unit description
 
-Rental status
+- Rental status
 
-Pricing
+- Pricing
 
-Owner or management details
+- Owner or management details
 
-You may proceed to rent the unit from this page (if available).
+- You may proceed to rent the unit from this page (if available).
 
-My Rental Page
+#### My Rental Page
 
 This page shows the unit you are currently renting.
 Homehive ensures a user cannot rent more than one property simultaneously.
 
-Settings
+#### Settings
 
 The Settings page allows you to manage your personal and rental-related configurations:
 
-Edit Profile
+- Edit Profile
 
-Customize Templates
+- Customize Templates
 
-Connect Stripe (for payment handling and automated rent flow)
+- Connect Stripe (for payment handling and automated rent flow)
 
-Help Center & Page Guides
+## Help Center & Page Guides
 
 Every Homehive application includes:
 
-A full Help Center accessible at the bottom of the app
+- A full Help Center accessible at the bottom of the app
 
-A quick guide on every page, accessible via the “?” icon in the top-right corner
+- A quick guide on every page, accessible via the “?” icon in the top-right corner
 
 These resources provide context-specific assistance and walkthroughs to ensure a smooth user experience.
