@@ -1,9 +1,28 @@
 # Introduction
 
-"Invoicer" app was founded to allow users easy access to create invoices from a selected template format. Its simplicity is the "pride" of the company. We thank all the hard work put forth by the development team and associated members. Thank you once again.
+Homehive is a lightweight, user-friendly platform designed to help individuals quickly generate and manage invoices for their properties or personal use. The app focuses on simplicity, security, and accessibility, allowing users to perform essential actions without unnecessary friction.
 
-## Capabilities of "Invoicer"
+## Homehive Capabilities
 
-Created for anonymous use case, "Invoicer" can be used without any login or sign up. Invoicer [Basic Version] is built to support creation of a "invoice". The basic version also allows users to apply a watermark on the invoice marking the status of the invoice. Eg, "Paid", "Draft" etc. All invoices can be printed as well. 
+### Homehive – Basic Version
 
-Invoicer [Pro Version] comes with all basic version features and also is able to support more variations of "invoices". The Pro Invoice version also comes with dashboard and user metrics data to visualize based on the specific "invoice". It is because of these personalized requirements, users have to sign in via google authentication to verify their identity. Users benefit with this association too as personal information are kept hidden and secure as well.
+The Basic Version of Homehive is built for instant, anonymous use—no login or account creation required. Users can:
+
+1. Create professional, customizable invoices
+2. Add watermarks to indicate invoice status (e.g., Paid, Draft, Overdue)
+3. Print invoices directly from the app
+4. Dashboard to view further details and to manage the created invoice
+
+This version is ideal for users who need fast, straightforward invoice creation without storing personal data.
+
+### Homehive – Pro Version
+
+The Pro Version includes all the features of the Basic Version and expands on them with advanced tools for users who require deeper functionality. Additional capabilities include:
+
+1. Create rental properties and assign tenants to them
+2. Connect stripe, allow payment collections via stripe
+3. Connect APRS (Automatic Payment Reminder System) to send payment reminders via email
+4. Connect docusign to create, update or sign lease terms
+5. View payment history and rental history for each assigned property
+
+To support these personalized features, the Pro Version uses secure Google Authentication. This ensures each user’s data is protected while keeping personal details private and accessible only to the verified account owner.
