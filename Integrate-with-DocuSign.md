@@ -8,3 +8,5 @@ In this document, we outline how we manage the ability to sign documents and vie
 2. Use provided "api" to manage "envelope" ( aka the individual record of document )
 
 ### Architecture Overview
+
+There is no concept of individual docusign accounts in this scenario. Every user is allocated the ability to use docusign when communicating between tenants. A general conceptual diagram workflow can consists of multiple edge cases. In our scenario of "Creating a lease document" - we can simply allow the property owner to send a pre-defined template of lease agreement to the tenant. The validity of the document is going to be handled by "Docusign" itself. To view a list of signed documents, we should display a dropdown of each individual record and fetch those data from docusign to display them. If the document itself is not that huge, we can probably just persist it in our db.
