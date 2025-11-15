@@ -89,3 +89,53 @@ Sender – The person or business issuing the invoice
 Receiver – The individual or organization receiving the invoice
 
 For example, if Client A sends an invoice to Client B, Client A is the Sender, and Client B is the Receiver.
+
+
+## Rental – How to Use the Application
+
+The Rental app helps users manage properties, rental activity and customize templates for quick access. Designed with clarity and simplicity, Rental ensures that users can rent only one unit at a time, preventing overlaps or conflicts. All rental clients are automatically enabled in the "APRS System" [Automatic Payment Reminder System] which allows rental tenants to get email notifications when associated rents are due.
+
+Rental Features
+Property List Page
+
+View all available rental units.
+Select any property to see more details or initiate the rental process.
+
+Single Property Page
+
+View detailed information about a specific property, including:
+
+Unit description
+
+Rental status
+
+Pricing
+
+Owner or management details
+
+You may proceed to rent the unit from this page (if available).
+
+My Rental Page
+
+This page shows the unit you are currently renting.
+Homehive ensures a user cannot rent more than one property simultaneously.
+
+Settings
+
+The Settings page allows you to manage your personal and rental-related configurations:
+
+Edit Profile
+
+Customize Templates
+
+Connect Stripe (for payment handling and automated rent flow)
+
+Help Center & Page Guides
+
+Every Homehive application includes:
+
+A full Help Center accessible at the bottom of the app
+
+A quick guide on every page, accessible via the “?” icon in the top-right corner
+
+These resources provide context-specific assistance and walkthroughs to ensure a smooth user experience.
