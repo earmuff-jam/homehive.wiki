@@ -11,4 +11,5 @@ This section is dedicated to improving the project "Homehive". From various tool
 | [Netlify Serverless functions](https://github.com/earmuff-jam/homehive/wiki/Netlify-Serverless-Functions) | Netlify Serverless Functions|
 | [Data Structure and System Architecture](https://github.com/earmuff-jam/homehive/wiki/Data-structure-and-System-Architecture) | Data Structure and System Architecture|
 | [Stripe Payment Services](https://github.com/earmuff-jam/homehive/wiki/Stripe-Payment-Services) | Stripe Payment Services|
+| [Docusign Services](https://github.com/earmuff-jam/homehive/wiki/Integrate-with-DocuSign) | Docusign Services|
 | [Payment Intent and Lifecycle](https://github.com/earmuff-jam/homehive/wiki/Payment-Intent-and-Lifecycle) | Payment Intent and Lifecycle|
