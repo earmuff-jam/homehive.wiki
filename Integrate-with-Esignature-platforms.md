@@ -10,13 +10,11 @@ The general idea behind allowing a authenticated user sign documents is fulfille
 
 #### API Comms 
 
-1. We expose an endpoint to display the status of the selected Esign platform. This is used to signal the user that the webapp can proceed wit h the docusign stuffs.
-
-2. We also then expose an endpoint `POST /templates` so that user can upload a new template to the system.
-
-3. After the template is created for the user to use / re-use, the property owner then can instantiate `the envelope`.
-
-4. The envelope is the document that needs to be signed by respective parties. Most third parties can send emails but some require manual intervention. The document signing apps that require manual intervention will require a seperate api call to fulfill.
+**Key points of discussion:**
+1. We expose `workspaces` to each user. In this workspace, the user can create `templates`. Once the templates are created, the user can create the `envelope`.
+2. Workspaces also support `Custom Branding` which we can use ( if needed post MVP ) and has its own `workspace/id/settings` route where we can update many other fields as well.
+3. The user can now send signed documents / documents for signing. To prevent tampering, once sent the data cannot be modified again.
+4. We also have the feature of embedded template where we can edit a template if necessary. ( this is also post MVP )
 
 #### Webhook Comms
 
