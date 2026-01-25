@@ -38,7 +38,7 @@ LineItem Object
 InvoiceStatus Object
 | Field    | Type    | Required | Notes |
 |---------|---------|----------|-------|
-| label   | string  | yes      | Status label ("Paid", "Draft", etc.) |
+| label   | string  | yes      | Status label (Paid, Draft, Overdue, Cancelled, None) |
 
 ### Sample Request
 ```
