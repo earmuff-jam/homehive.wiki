@@ -38,10 +38,7 @@ LineItem Object
 InvoiceStatus Object
 | Field    | Type    | Required | Notes |
 |---------|---------|----------|-------|
-| id      | number  | yes      | Unique numeric ID |
 | label   | string  | yes      | Status label ("Paid", "Draft", etc.) |
-| selected| boolean | no       | True if selected |
-| display | boolean | no       | True if badge should render |
 
 ### Sample Request
 ```
