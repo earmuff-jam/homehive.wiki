@@ -35,9 +35,45 @@ Customer (KYC) Compliance has been met and Owner is verified, the owner can then
 
 
 
+#### How to install stripe && stripe cli for dev
 
+To install stripe for development environment follow the steps listed on https://docs.stripe.com/stripe-cli/install?install-method=linux
 
+For WSL2 environments - 
+```
+curl -fsSL https://packages.stripe.dev/api/security/keypair/stripe-cli-gpg/public | \
+sudo gpg --dearmor -o /usr/share/keyrings/stripe.gpg
 
+echo "deb [signed-by=/usr/share/keyrings/stripe.gpg] https://packages.stripe.dev/stripe-cli-debian-local stable main" | \
+sudo tee /etc/apt/sources.list.d/stripe.list
 
+sudo apt update
+sudo apt install stripe
+stripe --version
+
+```
+
+Login to stripe CLI via `stripe login`. 
+Use business profile to open to Stripe and approve authentication; auth drops every 90 days.
+
+#### How to test stripe in local dev environment with webhook
+Change backend env file to point at localhost settings.
+Add stripe webhook url. -> We need to install stripe CLI for this.
+Run the backend in debug mode.
+Run the client.
+Meet the criteria to make payments for a property.
+Attempt to pay rent. Should navigate to the checkout page and redirected with rental payments updated. If webhook is connected, rental payment would change over time; might have to refresh the page.
+
+For all webhook connections, we need to install and login by stripe cli. Verify login before proceeding.
+
+7. Use the command to forward stripe messages to your localhost port. Without this, stripe will not be able to use your webhook because it is deployed in different locations - localhost vs stripe webhook notification handler which is probably deployed to AWS somewhere. The stripe cli after logging in can assume that role and redirect the message to the correct place.
+
+ `stripe listen --forward-to localhost:4225/.netlify/functions/<function that handles webhook>`
+
+8. After this we get a signing secret key from stripe cli. Use that as STRIPE_WEBHOOK_SECRET.
+
+9. Ensure you have DEV_ENV flag to true.
+
+10. Debug the server application. 
 
 
