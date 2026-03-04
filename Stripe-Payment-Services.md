@@ -66,9 +66,10 @@ Attempt to pay rent. Should navigate to the checkout page and redirected with re
 
 For all webhook connections, we need to install and login by stripe cli. Verify login before proceeding.
 
-7. Use the command to forward stripe messages to your localhost port. Without this, stripe will not be able to use your webhook because it is deployed in different locations - localhost vs stripe webhook notification handler which is probably deployed to AWS somewhere. The stripe cli after logging in can assume that role and redirect the message to the correct place.
+7. Use the command to forward stripe messages to your localhost port. Without this, stripe will not be able to use your webhook because it is deployed in different locations - localhost vs stripe webhook notification handler which is probably deployed to AWS somewhere. The stripe cli after logging in can assume that role and redirect the message to the correct place. Use the bottom one to test sandbox events using our own debug setup.
 
  `stripe listen --forward-to localhost:4225/.netlify/functions/<function that handles webhook>`
+ `stripe listen --api-key sk_test_ --forward-to localhost:4225/.netlify/functions/<function that handles webhook>`
 
 8. After this we get a signing secret key from stripe cli. Use that as STRIPE_WEBHOOK_SECRET.
 
