@@ -14,4 +14,5 @@ This section is dedicated to improving the project "Homehive". From various tool
 | [Docusign Services](https://github.com/earmuff-jam/homehive/wiki/Integrate-with-DocuSign) | Docusign Services|
 | [E-signature platforms](https://github.com/earmuff-jam/homehive/wiki/Integrate-with-Esignature-platforms) | Integrate with E-signature platforms|
 | [Payment Intent and Lifecycle](https://github.com/earmuff-jam/homehive/wiki/Payment-Intent-and-Lifecycle) | Payment Intent and Lifecycle|
+| [Electronic Token Signature System (ETSS)](https://github.com/earmuff-jam/homehive/wiki/Electronic-Token-Signature-System) | Electronic Token Signature System (ETSS)|
 | [External Integration with Homesquad.io](https://github.com/earmuff-jam/homehive/wiki/External-Integration-Homesquad.io) | External Integration with Homesquad.io|
