@@ -1,4 +1,4 @@
-## Integrate with Docusign
+## ~~Integrate with Docusign~~ Deprecated
 
 In this document, we outline how we manage the ability to sign documents and view them for future use.
 
