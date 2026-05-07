@@ -71,7 +71,7 @@ brew install openjdk@17
 ### Linux / WSL
 
 ```bash
-sudo apt install openjdk-17-jdk
+sudo apt install openjdk-21-jdk
 ```
 
 ### Verify
