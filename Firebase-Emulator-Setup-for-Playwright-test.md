@@ -1,8 +1,5 @@
-# Firebase Emulator Setup Plan (Invoicer App)
-
-## Goal
-
-Run Firebase Auth + Firestore locally so Playwright tests and development use a deterministic backend instead of production Firebase.
+# Firebase Emulator Setup Plan
+The goal of this spike is to support the ability to run Firebase Auth + Firestore locally so Playwright tests and development use a deterministic backend instead of production Firebase.
 
 ---
 
