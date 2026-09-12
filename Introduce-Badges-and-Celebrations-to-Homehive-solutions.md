@@ -24,3 +24,39 @@ An example of celebration would be on the same scenario as where the property ow
 ### Workflow
 
 Our first choice for maintaining browser celebrations would be an app in GitHub called `canvas-confetti`. I think this is a very simple and robust application, which can totally complete our requirement with ease instead of adding or scattering celebrations everywhere. We would rather want to keep it at one location and just utilize the celebration functions everywhere. 
+
+#### Example Implementation
+
+```
+const celebrations = {
+  badgeUnlocked: () => {
+    confetti({
+      particleCount: 120,
+      spread: 80,
+      startVelocity: 35,
+      origin: { y: 0.65 },
+    });
+  },
+
+  firstTenant: () => {
+    confetti({
+      particleCount: 150,
+      spread: 100,
+      colors: ["#4F46E5", "#22C55E", "#FACC15"],
+      origin: { y: 0.6 },
+    });
+  },
+
+  leaseSigned: () => {
+    // different, more subtle celebration
+  }
+};
+```
+
+Use it like this - 
+
+```
+await createTenant(tenant);
+celebrations.firstTenant();
+
+```
