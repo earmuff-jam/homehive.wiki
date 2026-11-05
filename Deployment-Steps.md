@@ -25,6 +25,12 @@ git push origin tags
 
 ```
 
+## Before starting the deployment steps.
+
+1. Navigate to releases `https://github.com/earmuff-jam/homehive/releases`
+2. Draft a new release BUT DO NOT CREATE A NEW TAG.
+3. Retrieve all the commit messages and create them in the above format.
+
 
 ## Steps to invoke the deployment
 
