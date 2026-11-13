@@ -12,4 +12,7 @@ When the property owner creates their property, they have the ability to tie or 
 5. The new lease would have the rent amount alongside the adjusted projected rent increase. However, the security deposit shall remain the same since the same tenant does not pay for a new security deposit.
 
 ## Architecture Overview
-Using firebase document strategy, we save the populated form fields alongside the signature replacement boxes into the database. During the timer for to renew, we update the same document with the new form fields alongside the signature replacement boxes. We also taken to consideration the projected rent increase for the upcoming year.
+Using firebase document strategy, we save the populated form fields alongside the signature replacement boxes into the database. During the timer for to renew, we update the same document with the new form fields alongside the signature replacement boxes. We also taken to consideration the projected rent increase for the upcoming year. 
+
+
+
